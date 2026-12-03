@@ -13,7 +13,7 @@ optdepends=(
   'linux-zen-headers: headers for the Zen kernel'
 )
 source=('kernel_src.zip')
-sha256sums=('6bed68b54bc573bb6fd4bc401f4f9b60883d80e2bb3e2bdfcbe29db503940099')
+sha256sums=('db2e5ddb5fc2506f14d5c41fa7af80eeea767f81eebc6cd5773439abfa9d3238')
 
 package() {
   install -d "$pkgdir/usr/src/${pkgname}-${pkgver}"
