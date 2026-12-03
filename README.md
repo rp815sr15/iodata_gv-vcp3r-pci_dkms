@@ -5,5 +5,5 @@ I-O DATA GV-VCP3R/PCI Driver Patch
 ```
 git clone https://github.com/rp815sr15/iodata_gv-vcp3r-pci_dkms.git -b arch-current --depth=1
 cd iodata_gv-vcp3r-pci_dkms
-makepkg -si
+makepkg -cCfsi
 ```
