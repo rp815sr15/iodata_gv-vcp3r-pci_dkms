@@ -12,10 +12,10 @@ optdepends=(
   'linux-lts-headers: headers for the LTS kernel'
   'linux-zen-headers: headers for the Zen kernel'
 )
-kernel_src_dir=('kernel_src')
-sha256sums=('SKIP')
+source=('kernel_src.zip')
+sha256sums=('6bed68b54bc573bb6fd4bc401f4f9b60883d80e2bb3e2bdfcbe29db503940099')
 
 package() {
   install -d "$pkgdir/usr/src/${pkgname}-${pkgver}"
-  cp -a "${kernel_src_dir}" "$pkgdir/usr/src/${pkgname}-${pkgver}/"
+  cp -a "${srcdir}/kernel_src/." "$pkgdir/usr/src/${pkgname}-${pkgver}/"
 }
