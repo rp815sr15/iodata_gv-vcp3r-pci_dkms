@@ -1,0 +1,17 @@
+#!/bin/sh
+set -e
+
+MODULE_NAME="cx88-vcp3r"
+MODULE_VERSION="1.0"
+
+case "$1" in
+    configure)
+        if ! dkms status -m "$MODULE_NAME" -v "$MODULE_VERSION" | grep -q "$MODULE_VERSION"; then
+            dkms add -m "$MODULE_NAME" -v "$MODULE_VERSION"
+        fi
+        dkms build -m "$MODULE_NAME" -v "$MODULE_VERSION" || true
+        dkms install -m "$MODULE_NAME" -v "$MODULE_VERSION" || true
+        ;;
+esac
+
+exit 0

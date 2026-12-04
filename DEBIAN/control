@@ -1,0 +1,8 @@
+Package: cx88-vcp3r-dkms
+Version: 1.0
+Section: kernel
+Priority: optional
+Architecture: all
+Depends: dkms (>= 2.1)
+Maintainer: 815keiSR015
+Description: DKMS source for cx88-vcp3r kernel module
